@@ -3,16 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Сайты сообществ VK</title>
+<title>Мои примеры сайтов для бизнеса</title>
 <style>
   :root{
-    --bg:#faf8f4; --ink:#1c1a17; --muted:#6b655c; --line:#e3ddd2; --card:#fff;
+    --bg:#faf8f4; --ink:#1c1a17; --muted:#6b655c; --line:#e3ddd2; --card:#fff; --accent:#b4762a;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
   main{max-width:880px;margin:0 auto;padding:56px 20px 80px}
+  .tagline{color:var(--accent);font-size:14px;font-weight:600;margin:0 0 6px}
   h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(28px,4.5vw,44px);letter-spacing:-.5px;margin:0 0 8px}
-  p.lead{margin:0 0 40px;color:var(--muted);max-width:60ch}
+  p.lead{margin:0 0 16px;color:var(--muted);max-width:62ch}
+  .cta{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);padding:10px 16px;border-radius:999px;font-size:14px;margin:0 0 40px}
+  .cta:hover{border-color:var(--accent);color:var(--accent)}
   ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
   li{border-bottom:1px solid var(--line)}
   a.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:18px 4px;text-decoration:none;color:inherit}
@@ -26,8 +29,10 @@
 </head>
 <body>
 <main>
-  <h1>Сайты сообществ VK</h1>
-  <p class="lead">Одностраничные визитки, собранные только по открытым данным сообществ ВКонтакте.</p>
+  <p class="tagline">Кирилл Волков · сайты-визитки за 2–3 дня</p>
+  <h1>Вот мои примеры</h1>
+  <p class="lead">Работы для сообществ ВКонтакте: каждая визитка собрана только по открытым данным сообщества, без выдуманных цен и отзывов. Выбери свою нишу и смотри, как это выглядит.</p>
+  <a class="cta" href="https://t.me/blisme">Написать мне →</a>
   <ul>
     <li><a class="row" href="elite-perfume/"><span><span class="name">ELITE Perfume</span><span class="what" style="display:block">Наливная парфюмерия</span></span><span class="arrow">→</span></a></li>
     <li><a class="row" href="trendfit-chkalovsk/"><span><span class="name">ТрендФит</span><span class="what" style="display:block">Фитнес, г. Чкаловск</span></span><span class="arrow">→</span></a></li>
@@ -39,7 +44,7 @@
     <li><a class="row" href="detskiy-ray-barysh/"><span><span class="name">«Детский Рай»</span><span class="what" style="display:block">Магазин детских товаров · Барыш</span></span><span class="arrow">→</span></a></li>
     <li><a class="row" href="flora-chernushka/"><span><span class="name">Цветы «Флора»</span><span class="what" style="display:block">Цветочный магазин · Чернушка</span></span><span class="arrow">→</span></a></li>
   </ul>
-  <footer>Источник данных — открытые страницы сообществ ВКонтакте. Ничего не выдумано: на каждом сайте только то, что есть на странице сообщества.</footer>
+  <footer>Все сайты собраны по открытым страницам сообществ ВКонтакте. Хочешь такой же для своего бизнеса — напиши мне.</footer>
 </main>
 </body>
 </html>
