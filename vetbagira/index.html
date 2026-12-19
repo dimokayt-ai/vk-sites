@@ -11,13 +11,13 @@
   <meta property="og:title" content="Ветклиника «Багира» в Балабаново">
   <meta property="og:description" content="ул. Боровская, 16. Приём ведёт Матвеев Владимир Николаевич. Телефон +7 (930) 753-28-88.">
   <meta property="og:image" content="images/vet-01.jpg">
-  <meta property="og:image:alt" content="Здание ветклиники «Багира» на улице Боровской, 16 в Балабаново">
-  <meta name="theme-color" content="#eef3f5">
+  <meta property="og:image:alt" content="Логотип ветклиники «Багира»: чёрная пантера на фоне синего ветеринарного креста">
+  <meta name="theme-color" content="#f3eee1">
   <link rel="icon" type="image/jpeg" href="images/avatar.jpg">
   <link rel="apple-touch-icon" href="images/avatar.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -60,22 +60,27 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#top" aria-label="Ветклиника «Багира», наверх">
-        <img class="wordmark-mark" src="images/avatar.jpg" width="44" height="44" alt="">
-        <span class="wordmark-text">
-          <span class="wordmark-name">Багира</span>
-          <span class="wordmark-sub">ветеринарная клиника</span>
+      <a class="brand" href="#top" aria-label="Ветклиника «Багира», наверх">
+        <img class="brand-mark" src="images/avatar.jpg" width="44" height="44" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Багира</span>
+          <span class="brand-sub">ветеринарная клиника</span>
         </span>
       </a>
       <nav class="main-nav" aria-label="Основная навигация">
         <ul>
           <li><a href="#doctor">Врач</a></li>
-          <li><a href="#services">Чем можем помочь</a></li>
-          <li><a href="#contacts">График и адрес</a></li>
+          <li><a href="#services">Помощь</a></li>
+          <li><a href="#contacts">График</a></li>
           <li><a href="#faq">Вопросы</a></li>
         </ul>
       </nav>
-      <a class="header-phone" href="tel:+79307532888">+7 (930) 753-28-88</a>
+      <a class="header-phone" href="tel:+79307532888" aria-label="Позвонить: +7 (930) 753-28-88">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 4h3.5l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5C10.7 20 4 13.3 3.5 5.6A1.5 1.5 0 0 1 5 4Z"/>
+        </svg>
+        <span class="header-phone-text">+7 (930) 753-28-88</span>
+      </a>
     </div>
   </header>
 
@@ -83,116 +88,228 @@
     <section class="hero" id="top" aria-label="Ветклиника «Багира» в Балабаново">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1>Ветклиника «Багира» в Балабаново</h1>
-          <p class="hero-lede">Приём ведёт ветеринарный врач Матвеев Владимир Николаевич. Клиника на Боровской, 16.</p>
+          <h1 class="hero-title">
+            <span class="hero-brand">Багира</span>
+            <span class="hero-kind">ветеринарная клиника в Балабаново</span>
+          </h1>
+          <p class="hero-lede">Приём ведёт ветеринарный врач Матвеев Владимир Николаевич. Мы на Боровской, 16: позвоните, чтобы уточнить, что нужно вашему питомцу.</p>
+          <p class="hero-status-line">
+            <span class="open-status" role="status" data-open="false">Сейчас уточним по графику…</span>
+          </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="tel:+79307532888">Позвонить</a>
-            <a class="btn btn-secondary" href="https://vk.ru/vetbagira" target="_blank" rel="noopener">Написать в VK</a>
+            <a class="btn btn-ghost" href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">Написать в VK</a>
           </div>
-          <dl class="hero-facts">
+          <dl class="hero-meta">
             <div>
-              <dt>Адрес</dt>
-              <dd>ул. Боровская, 16,<br>Балабаново</dd>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.2 12 21 12 21Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+                Адрес
+              </dt>
+              <dd>ул. Боровская, 16</dd>
             </div>
             <div>
-              <dt>График</dt>
-              <dd class="fact-hours">
-                <span>вт-пт 9:00-19:00</span>
-                <span>сб-вс 9:00-15:00</span>
-                <span>пн выходной</span>
-              </dd>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+                График
+              </dt>
+              <dd>вт–пт 9:00–19:00<br>сб–вс 9:00–15:00</dd>
             </div>
+          </dl>
+        </div>
+
+        <figure class="hero-plate">
+          <div class="plate-frame">
+            <svg class="plate-art" viewBox="0 100 560 280" aria-hidden="true" focusable="false">
+              <defs>
+                <pattern id="hatch-fine" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+                  <line class="hatch-line" x1="0" y1="0" x2="0" y2="4" stroke-width="0.55"/>
+                </pattern>
+                <clipPath id="cat-clip">
+                  <path d="M 206 346 C 205 330 205 316 206 304 C 196 294 191 280 192 264 C 193 246 200 234 210 226 C 220 218 226 210 227 200 L 238 200 C 240 222 246 238 252 252 C 258 268 260 288 258 306 C 256 322 252 334 250 346 Z"/>
+                  <circle cx="238" cy="182" r="26"/>
+                  <path d="M 230 160 L 236 138 L 248 156 Z"/>
+                  <path d="M 246 156 L 258 140 L 262 162 Z"/>
+                </clipPath>
+                <clipPath id="dog-clip">
+                  <path d="M 354 346 C 355 328 355 314 354 302 C 366 292 372 278 371 262 C 370 244 362 232 352 224 C 341 216 335 208 334 198 L 322 198 C 318 220 310 238 304 252 C 298 268 296 288 298 306 C 300 322 306 334 308 346 Z"/>
+                  <circle cx="322" cy="180" r="26"/>
+                  <path d="M 302 186 C 288 188 280 196 282 204 C 284 212 294 216 302 212 C 306 206 306 194 302 186 Z"/>
+                  <path d="M 312 154 C 302 158 298 172 300 188 C 302 200 308 204 312 196 C 306 186 308 168 318 160 Z"/>
+                  <path d="M 340 158 C 352 162 358 176 354 196 C 350 210 340 212 336 204 C 342 192 340 174 330 164 Z"/>
+                </clipPath>
+              </defs>
+
+              <g class="plate-scene">
+                <path class="ground-line draw" pathLength="1" d="M84 346H476" />
+                <path class="ground-shadow" d="M96 352h368v14H96z" />
+
+                <g class="animal cat">
+                  <g class="plate-ink">
+                    <path class="animal-shape" d="M 206 346 C 205 330 205 316 206 304 C 196 294 191 280 192 264 C 193 246 200 234 210 226 C 220 218 226 210 227 200 L 238 200 C 240 222 246 238 252 252 C 258 268 260 288 258 306 C 256 322 252 334 250 346 Z"/>
+                    <circle class="animal-shape" cx="238" cy="182" r="26"/>
+                    <path class="animal-shape" d="M 230 160 L 236 138 L 248 156 Z"/>
+                    <path class="animal-shape" d="M 246 156 L 258 140 L 262 162 Z"/>
+                    <g clip-path="url(#cat-clip)">
+                      <rect x="180" y="130" width="100" height="230" fill="url(#hatch-fine)" />
+                    </g>
+                    <path class="animal-detail" d="M 232 178 c 3 -3 7 -3 10 0 M 258 186 l -5 3 5 3 M 236 196 h 16 M 236 202 l 14 4" />
+                    <path class="animal-detail" d="M 234 300 c 0 14 0 30 -1 42" />
+                    <path class="animal-tail" d="M 208 342 C 196 350 184 350 180 343 C 177 337 183 331 191 334 C 201 337 212 344 228 345" />
+                    <path class="animal-detail" d="M 184 340 c 6 -1 12 2 16 4" />
+                  </g>
+                </g>
+
+                <g class="animal dog">
+                  <g class="plate-ink">
+                    <path class="animal-shape" d="M 354 346 C 355 328 355 314 354 302 C 366 292 372 278 371 262 C 370 244 362 232 352 224 C 341 216 335 208 334 198 L 322 198 C 318 220 310 238 304 252 C 298 268 296 288 298 306 C 300 322 306 334 308 346 Z"/>
+                    <circle class="animal-shape" cx="322" cy="180" r="26"/>
+                    <path class="animal-shape" d="M 302 186 C 288 188 280 196 282 204 C 284 212 294 216 302 212 C 306 206 306 194 302 186 Z"/>
+                    <path class="animal-shape" d="M 312 154 C 302 158 298 172 300 188 C 302 200 308 204 312 196 C 306 186 308 168 318 160 Z"/>
+                    <path class="animal-shape" d="M 340 158 C 352 162 358 176 354 196 C 350 210 340 212 336 204 C 342 192 340 174 330 164 Z"/>
+                    <g clip-path="url(#dog-clip)">
+                      <rect x="270" y="130" width="110" height="230" fill="url(#hatch-fine)" />
+                    </g>
+                    <path class="animal-detail" d="M 314 174 c 3 -3 7 -3 10 0 M 284 202 c 3 0 6 1 8 3 M 286 209 c -1 4 1 7 5 8 M 300 190 c 0 4 -1 7 -3 10" />
+                    <path class="animal-detail" d="M 322 300 c 0 14 0 30 -1 42" />
+                    <path class="animal-shape" d="M 350 318 C 364 314 372 302 369 290 C 367 282 360 279 356 284 C 362 292 360 302 348 308 Z"/>
+                    <path class="animal-detail" d="M 356 312 c 6 -4 9 -11 9 -18" />
+                  </g>
+                </g>
+
+                <g class="plate-flora">
+                  <path d="M470 346c-2-18 0-30 6-42M476 304c-8-2-12-8-12-14 8 0 12 4 12 14ZM476 318c8-2 12-8 12-16-8 0-12 6-12 16Z" />
+                  <path d="M96 346c0-14 4-24 10-32M106 314c-8-2-11-7-11-13 7 0 11 4 11 13ZM106 326c7-2 10-7 10-13-7 0-10 5-10 13Z" />
+                </g>
+              </g>
+            </svg>
+            <figcaption class="plate-caption">
+              <span class="plate-caption-main">Кошки, собаки и другие питомцы</span>
+              <span class="plate-caption-sub">Felis catus · Canis familiaris</span>
+            </figcaption>
+          </div>
+          <img class="plate-stamp" src="images/avatar.jpg" width="72" height="72" alt="" aria-hidden="true">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section doctor" id="doctor" aria-labelledby="doctor-title">
+      <div class="container doctor-grid">
+        <div class="doctor-copy">
+          <h2 id="doctor-title">Врач клиники</h2>
+          <p class="doctor-name">Матвеев Владимир Николаевич</p>
+          <p class="doctor-role">ветеринарный врач</p>
+          <p class="doctor-text">Приём ведёт по графику клиники. Если не знаете, с чего начать, позвоните: <a href="tel:+79307532888">+7 (930) 753-28-88</a>.</p>
+        </div>
+        <div class="record-card">
+          <p class="record-head">Карточка клиники</p>
+          <dl class="record-list">
             <div>
               <dt>Телефон</dt>
               <dd><a href="tel:+79307532888">+7 (930) 753-28-88</a></dd>
             </div>
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Балабаново, ул. Боровская, 16</dd>
+            </div>
+            <div>
+              <dt>Сообщество VK</dt>
+              <dd><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">vk.ru/vetbagira</a> · 438 подписчиков</dd>
+            </div>
+            <div>
+              <dt>Создано</dt>
+              <dd>20 мая 2023</dd>
+            </div>
           </dl>
         </div>
-        <div class="hero-visual">
-          <figure class="logo-frame">
-            <img src="images/avatar.jpg" width="240" height="240" alt="Логотип ветеринарной клиники «Багира»: чёрная пантера на фоне синего ветеринарного креста" fetchpriority="high">
-          </figure>
-        </div>
       </div>
     </section>
 
-    <section class="section" id="doctor" aria-labelledby="doctor-title">
-      <div class="container doctor-grid">
-        <div class="doctor-intro">
-          <h2 id="doctor-title">Врач клиники</h2>
-          <p class="statement">Матвеев Владимир Николаевич ведёт приём в «Багире».</p>
-          <p class="section-note">Если не знаете, с чего начать, позвоните в клинику или напишите в сообщество VK.</p>
-        </div>
-        <dl class="fact-list">
-          <div class="fact-row">
-            <dt>Врач</dt>
-            <dd>Матвеев Владимир Николаевич</dd>
-          </div>
-          <div class="fact-row">
-            <dt>Телефон</dt>
-            <dd><a href="tel:+79307532888">+7 (930) 753-28-88</a></dd>
-          </div>
-          <div class="fact-row">
-            <dt>Сообщество VK</dt>
-            <dd><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener">vk.ru/vetbagira</a>, 438 подписчиков</dd>
-          </div>
-          <div class="fact-row">
-            <dt>Сообщество создано</dt>
-            <dd>20 мая 2023 года</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section section-band" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <div class="section-head">
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container services-grid">
+        <div class="services-intro">
           <h2 id="services-title">Чем можем помочь</h2>
-          <p>Здесь только то, что подтверждено страницей клиники и отзывом владелицы животного.</p>
+          <p>Только то, что подтверждено страницей клиники и отзывом владелицы. Полный перечень услуг и стоимость уточняйте по телефону.</p>
+          <a class="btn btn-primary" href="tel:+79307532888">Уточнить по телефону</a>
         </div>
-        <div class="service-list">
-          <article class="service-row">
-            <h3>Приём и консультация</h3>
-            <p>Приём и консультация ветеринарного врача. Что возможно в вашем случае, уточняйте по телефону.</p>
-          </article>
-          <article class="service-row">
-            <h3>Вакцинация</h3>
-            <p>В отзыве посетительницы упоминаются прививки. Возможность и стоимость уточняйте по телефону.</p>
-          </article>
-          <article class="service-row">
-            <h3>Кастрация и стерилизация</h3>
-            <p>В том же отзыве упоминается кастрация кота. Возможность и стоимость уточняйте по телефону.</p>
-          </article>
-        </div>
-        <div class="service-note">
-          <p>Полный перечень услуг на странице клиники не опубликован. Уточнить его и стоимость можно по телефону <a href="tel:+79307532888">+7 (930) 753-28-88</a>.</p>
-        </div>
+        <ul class="service-list">
+          <li class="service-item">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 7v9a8 8 0 0 0 16 0V7"/>
+                <path d="M12 7h4M28 7h4"/>
+                <path d="M24 24v4c0 7 5 9 9 11"/>
+                <circle cx="36" cy="41" r="4.5"/>
+              </svg>
+            </span>
+            <div class="service-body">
+              <h3>Приём и консультация</h3>
+              <p>Ветеринарный врач осмотрит питомца и объяснит, что делать дальше.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 40l9-9"/>
+                <path d="M14 27l7 7"/>
+                <path d="M17 34 31 20"/>
+                <path d="M28 17l3 3"/>
+                <path d="M31 20l4 4"/>
+                <path d="M33 9h6v6"/>
+                <path d="M36 12l-5 5"/>
+                <path d="M39 15l-5 5"/>
+              </svg>
+            </span>
+            <div class="service-body">
+              <h3>Вакцинация</h3>
+              <p>Прививки упоминает и отзыв владелицы. Возможность и стоимость уточняйте по телефону.</p>
+            </div>
+          </li>
+          <li class="service-item">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 16c-3-5-9-6-12-3 6 3 8 9 7 15 5 1 9-2 11-6 2 4 6 7 11 6-1-6 1-12 7-15-3-3-9-2-12 3"/>
+                <path d="M24 22v14"/>
+                <path d="M19 27h10"/>
+                <circle cx="12" cy="36" r="2"/>
+                <circle cx="36" cy="36" r="2"/>
+                <path d="M14 38c4 5 16 5 20 0"/>
+              </svg>
+            </span>
+            <div class="service-body">
+              <h3>Кастрация и стерилизация</h3>
+              <p>Кастрацию кота упоминает отзыв. Возможность и стоимость уточняйте по телефону.</p>
+            </div>
+          </li>
+        </ul>
       </div>
+      <p class="service-note container">Полный перечень услуг на странице клиники не опубликован. Уточнить его и стоимость можно по телефону <a href="tel:+79307532888">+7 (930) 753-28-88</a>.</p>
     </section>
 
-    <section class="section" id="review" aria-labelledby="review-title">
-      <div class="container review-grid">
+    <section class="section review-section" id="review" aria-labelledby="review-title">
+      <div class="container review-wrap">
         <h2 id="review-title">Отзыв владелицы</h2>
         <figure class="review">
+          <span class="review-stamp" aria-hidden="true">VK · 2023</span>
           <blockquote>
             <p>«Отличная вет.клиника, грамотный и квалифицированный доктор, знает как и чем лечить животных. Проводили там кастрацию коту, делали прививки.»</p>
           </blockquote>
           <figcaption>
             <span class="review-author">Анна Воронцова</span>
-            <span class="review-meta">2 августа 2023, комментарии сообщества VK</span>
+            <span class="review-meta">2 августа 2023 · комментарии сообщества VK</span>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="section" id="contacts" aria-labelledby="contacts-title">
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="contacts-title">График работы и адрес</h2>
-          <p class="open-status-line"><span class="open-status" role="status" data-open="false">Статус по графику смотрите в таблице</span></p>
+          <h2 id="contacts-title">График и адрес</h2>
+          <p class="open-status-line"><span class="open-status" role="status" data-open="false">Сейчас уточним по графику…</span></p>
         </div>
         <div class="contacts-grid">
-          <div class="schedule-wrap">
+          <div class="schedule-card">
             <table class="schedule">
               <caption class="visually-hidden">Часы работы ветклиники «Багира» по дням недели</caption>
               <thead>
@@ -208,60 +325,58 @@
                 </tr>
                 <tr data-day="2">
                   <th scope="row">Вторник</th>
-                  <td>с 9:00 до 19:00</td>
+                  <td>9:00–19:00</td>
                 </tr>
                 <tr data-day="3">
                   <th scope="row">Среда</th>
-                  <td>с 9:00 до 19:00</td>
+                  <td>9:00–19:00</td>
                 </tr>
                 <tr data-day="4">
                   <th scope="row">Четверг</th>
-                  <td>с 9:00 до 19:00</td>
+                  <td>9:00–19:00</td>
                 </tr>
                 <tr data-day="5">
                   <th scope="row">Пятница</th>
-                  <td>с 9:00 до 19:00</td>
+                  <td>9:00–19:00</td>
                 </tr>
                 <tr data-day="6">
                   <th scope="row">Суббота</th>
-                  <td>с 9:00 до 15:00</td>
+                  <td>9:00–15:00</td>
                 </tr>
                 <tr data-day="0">
                   <th scope="row">Воскресенье</th>
-                  <td>с 9:00 до 15:00</td>
+                  <td>9:00–15:00</td>
                 </tr>
               </tbody>
             </table>
-            <p class="schedule-note">Статус «открыто / закрыто» считается по времени клиники. Праздники и изменения в графике он не учитывает: перед поездкой лучше позвонить.</p>
+            <p class="schedule-note">«Открыто / закрыто» считается по московскому времени. Праздники и изменения графика не учитываются: перед поездкой лучше позвонить.</p>
           </div>
 
-          <div class="contact-panel">
+          <aside class="contact-card">
             <h3>Как нас найти</h3>
             <p class="contact-address">г. Балабаново,<br>ул. Боровская, 16</p>
             <ul class="contact-links">
               <li><a href="tel:+79307532888">+7 (930) 753-28-88</a></li>
-              <li><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener">Ветклиника «Багира» в VK</a></li>
-              <li><a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener">Открыть в Яндекс.Картах</a></li>
+              <li><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">Ветклиника «Багира» в VK</a></li>
+              <li><a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener noreferrer">Открыть в Яндекс.Картах</a></li>
             </ul>
-            <div class="contact-actions">
-              <a class="btn btn-on-dark" href="tel:+79307532888">Позвонить</a>
-            </div>
+            <a class="btn btn-primary" href="tel:+79307532888">Позвонить</a>
             <figure class="building">
-              <img src="images/vet-01.jpg" width="640" height="644" alt="Здание ветклиники «Багира» на улице Боровской, 16 в Балабаново" loading="lazy">
+              <img src="images/vet-02.jpg" width="108" height="144" alt="Здание ветклиники «Багира» на улице Боровской, 16 в Балабаново">
               <figcaption>Здание клиники на Боровской, 16</figcaption>
             </figure>
-          </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="section section-band" id="faq" aria-labelledby="faq-title">
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
       <div class="container faq-wrap">
         <h2 id="faq-title">Частые вопросы</h2>
         <div class="faq-list">
           <details>
             <summary>Когда клиника открыта?</summary>
-            <p>Со вторника по пятницу с 9:00 до 19:00, в субботу и воскресенье с 9:00 до 15:00. Понедельник выходной.</p>
+            <p>Со вторника по пятницу с 9:00 до 19:00, в субботу и воскресенье с 9:00 до 15:00. Понедельник — выходной.</p>
           </details>
           <details>
             <summary>Кто ведёт приём?</summary>
@@ -273,7 +388,11 @@
           </details>
           <details>
             <summary>Где находится клиника?</summary>
-            <p>г. Балабаново, ул. Боровская, 16. Точку можно открыть в <a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener">Яндекс.Картах</a>.</p>
+            <p>г. Балабаново, ул. Боровская, 16. Точку можно открыть в <a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener noreferrer">Яндекс.Картах</a>.</p>
+          </details>
+          <details>
+            <summary>Можно записаться онлайн?</summary>
+            <p>Онлайн-записи нет. Позвоните по телефону <a href="tel:+79307532888">+7 (930) 753-28-88</a> или напишите в <a href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">VK</a>.</p>
           </details>
         </div>
       </div>
@@ -282,29 +401,43 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
+      <div class="footer-brand">
+        <img src="images/avatar.jpg" width="52" height="52" alt="" class="footer-mark">
         <p class="footer-name">Ветклиника «Багира»</p>
         <p class="footer-line">г. Балабаново, ул. Боровская, 16</p>
-        <p class="footer-line">Врач: Матвеев Владимир Николаевич</p>
       </div>
       <div>
         <p class="footer-head">Связаться</p>
         <ul class="footer-links">
           <li><a href="tel:+79307532888">+7 (930) 753-28-88</a></li>
-          <li><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener">Сообщество VK</a></li>
-          <li><a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener">Яндекс.Карты</a></li>
+          <li><a href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">Сообщество VK</a></li>
+          <li><a href="https://yandex.ru/maps/?text=%D0%91%D0%B0%D0%BB%D0%B0%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%20%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2016" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-head">На странице</p>
         <ul class="footer-links">
+          <li><a href="#doctor">Врач</a></li>
+          <li><a href="#services">Помощь</a></li>
           <li><a href="#contacts">График и адрес</a></li>
           <li><a href="#faq">Частые вопросы</a></li>
           <li><a href="#top">Наверх</a></li>
         </ul>
       </div>
     </div>
+    <div class="container footer-bottom">
+      <p>Врач: Матвеев Владимир Николаевич</p>
+      <p>Сообщество VK: 438 подписчиков, с 20 мая 2023</p>
+    </div>
   </footer>
+
+  <div class="mobile-bar">
+    <a class="mobile-bar-call" href="tel:+79307532888">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5C10.7 20 4 13.3 3.5 5.6A1.5 1.5 0 0 1 5 4Z"/></svg>
+      Позвонить
+    </a>
+    <a class="mobile-bar-vk" href="https://vk.ru/vetbagira" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+  </div>
 
   <script src="script.js"></script>
 </body>

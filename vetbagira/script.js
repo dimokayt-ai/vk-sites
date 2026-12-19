@@ -109,7 +109,6 @@ function updateStatus() {
       if (head) {
         var mark = document.createElement("span");
         mark.className = "today-mark";
-        mark.setAttribute("aria-hidden", "true");
         mark.textContent = "сегодня";
         head.appendChild(mark);
       }
