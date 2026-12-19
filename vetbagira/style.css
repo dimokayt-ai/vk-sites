@@ -268,6 +268,11 @@ svg {
   background: var(--blue-dark);
 }
 
+/* PNG-иконка из набора тёмно-синяя: на синей кнопке осветляем её до цвета текста */
+.icon-on-blue {
+  filter: brightness(0) invert(1);
+}
+
 /* ---------- Buttons ---------- */
 
 .btn {
@@ -329,12 +334,11 @@ svg {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-  font-size: var(--text-hero);
 }
 
 .hero-brand {
   font-family: var(--font-display);
-  font-size: inherit;
+  font-size: var(--text-hero);
   font-weight: 700;
   line-height: 0.95;
 }
@@ -445,51 +449,14 @@ svg {
   pointer-events: none;
 }
 
-.plate-art {
+.plate-photo {
   width: 100%;
   height: auto;
-  color: var(--ink);
-}
-
-.plate-art .hatch-line {
-  stroke: var(--card);
-}
-
-.plate-art .animal-shape {
-  fill: var(--ink);
-}
-
-.plate-art .animal-detail {
-  fill: none;
-  stroke: var(--card);
-  stroke-width: 1.4;
-  stroke-linecap: round;
-}
-
-.plate-art .animal-tail {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 9;
-  stroke-linecap: round;
-}
-
-.plate-art .ground-line {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 2;
-  stroke-linecap: round;
-}
-
-.plate-art .ground-shadow {
-  fill: var(--ink);
-  opacity: 0.12;
-}
-
-.plate-art .plate-flora path {
-  fill: none;
-  stroke: var(--sage);
-  stroke-width: 1.5;
-  stroke-linecap: round;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  border-radius: 0.6rem;
+  background: var(--paper-deep);
 }
 
 .plate-caption {
@@ -670,7 +637,7 @@ h2 {
   overflow: hidden;
 }
 
-.service-icon svg {
+.service-icon img {
   width: 2.1rem;
   height: 2.1rem;
 }
@@ -1090,13 +1057,7 @@ h2 {
     animation: stamp-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) 0.55s both;
   }
 
-  .plate-art .draw {
-    stroke-dasharray: 1;
-    stroke-dashoffset: 1;
-    animation: draw 1.3s cubic-bezier(0.4, 0, 0.2, 1) 0.3s forwards;
-  }
-
-  .plate-art .plate-ink {
+  .plate-photo {
     opacity: 0;
     animation: plate-ink-in 0.9s ease-out 0.5s forwards;
   }
@@ -1134,12 +1095,6 @@ h2 {
     to {
       opacity: 1;
       transform: rotate(6deg) scale(1);
-    }
-  }
-
-  @keyframes draw {
-    to {
-      stroke-dashoffset: 0;
     }
   }
 
