@@ -1,0 +1,30 @@
+[
+ {
+  "shape": "Service sheet",
+  "theme": "Ink",
+  "axes": "light/grotesk-sans/chromatic-teal",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "photographs: the logo and the master at work (2, owner)",
+  "photos": [],
+  "entry": "stiral-service",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|Margin-aligned|None",
+  "sections": [
+   "Hero",
+   "Services bento",
+   "Symptoms split (head right)",
+   "Steps",
+   "FAQ details",
+   "Contacts ink band",
+   "Footer statement"
+  ],
+  "signature": "the three-verb promise beside the real master photo",
+  "waived": [
+   "22"
+  ],
+  "prompt": "Landing for the washing machine service in Tyumen",
+  "date": "2026-12-20",
+  "mode": "build"
+ }
+]
