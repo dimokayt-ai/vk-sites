@@ -3,89 +3,503 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Мои примеры сайтов для бизнеса</title>
+<title>Вот мои примеры — сайты для бизнеса и сообществ</title>
+<meta name="description" content="Портфолио сайтов-визиток для малого бизнеса и сообществ ВКонтакте: красота и здоровье, дети, спорт, еда и цветы, товары и услуги. Каждая визитка собрана только по открытым данным. Кирилл Волков и Евгений Минаев.">
+<meta name="theme-color" content="#e6e7e0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Вот мои примеры — сайты для бизнеса и сообществ">
+<meta property="og:description" content="Работы для малого бизнеса и сообществ ВКонтакте. Каждая визитка собрана только по открытым данным, без выдуманных цен и отзывов.">
+<meta property="og:image" content="previews/vetbagira.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191813'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' fill='%23e6e7e0' text-anchor='middle'%3EП%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#faf8f4; --ink:#1c1a17; --muted:#6b655c; --line:#e3ddd2; --card:#fff; --accent:#b4762a;
+    --paper:#e6e7e0;
+    --paper-2:#edede7;
+    --ink:#191813;
+    --ink-soft:#4c4a40;
+    --rule:rgba(25,24,19,.22);
+    --rule-hard:rgba(25,24,19,.55);
+    --red:#b02018;
+    --serif:"PT Serif",Georgia,"Times New Roman",serif;
+    --sans:"PT Sans","Segoe UI",system-ui,sans-serif;
+    --narrow:"PT Sans Narrow","Arial Narrow",Impact,sans-serif;
   }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
-  main{max-width:880px;margin:0 auto;padding:56px 20px 80px}
-  .tagline{color:var(--accent);font-size:14px;font-weight:600;margin:0 0 6px}
-  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(28px,4.5vw,44px);letter-spacing:-.5px;margin:0 0 8px}
-  p.lead{margin:0 0 16px;color:var(--muted);max-width:62ch}
-  .cta{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);padding:10px 16px;border-radius:999px;font-size:14px;margin:0 0 40px}
-  .cta:hover{border-color:var(--accent);color:var(--accent)}
-  h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin:36px 0 8px}
-  ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-  li{border-bottom:1px solid var(--line)}
-  a.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 4px;text-decoration:none;color:inherit}
-  a.row:hover{background:var(--card)}
-  .name{font-weight:600;font-size:17px}
-  .what{color:var(--muted);font-size:14px;margin-top:2px}
-  .arrow{color:var(--muted);font-size:15px;white-space:nowrap}
-  a.row:hover .arrow{color:var(--ink)}
-  footer{margin-top:48px;color:var(--muted);font-size:13px}
+  *,*::before,*::after{box-sizing:border-box}
+  html{color-scheme:light;-webkit-text-size-adjust:100%;scrollbar-width:thin;scrollbar-color:var(--ink-soft) var(--paper)}
+  body{
+    margin:0;
+    background-color:var(--paper);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    color:var(--ink);
+    font:400 17px/1.55 var(--serif);
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit}
+  img{max-width:100%}
+  ::selection{background:var(--red);color:var(--paper)}
+  :focus-visible{outline:2px solid var(--red);outline-offset:3px}
+  .wrap{max-width:1320px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .skip{position:absolute;top:-100px;left:12px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 14px;font:700 13px/1 var(--sans);text-decoration:none;text-transform:uppercase;letter-spacing:.08em}
+  .skip:focus{top:12px}
+
+  /* ── шапка ── */
+  .masthead{padding-top:clamp(10px,1.4vw,18px)}
+  .strip{
+    display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;
+    padding-bottom:8px;border-bottom:1px solid var(--ink);
+    font:700 11px/1.25 var(--narrow);letter-spacing:.14em;text-transform:uppercase;
+  }
+  .strip span:last-child{color:var(--ink-soft)}
+  .front{
+    display:grid;grid-template-columns:minmax(0,1fr) clamp(250px,25vw,330px);
+    gap:clamp(18px,3.4vw,56px);align-items:end;
+    padding:clamp(14px,2vw,26px) 0 clamp(18px,2.4vw,32px);
+  }
+  .nameplate{margin:0;font-weight:400;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+  .np-a{font:italic 400 clamp(19px,3vw,36px)/1 var(--serif);padding-left:.18em}
+  .np-b{font:700 clamp(62px,12.6vw,176px)/.84 var(--narrow);text-transform:uppercase;letter-spacing:-.015em;margin-top:.02em}
+  .front-side{min-width:0}
+  .dek{margin:0 0 16px;font-size:clamp(15.5px,1.25vw,18px);line-height:1.45;max-width:42ch}
+  .cta{
+    display:block;text-decoration:none;border:2px solid var(--ink);padding:16px 16px 12px;
+    transition:background-color .2s ease,color .2s ease;
+  }
+  .cta-k{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:700 clamp(19px,1.9vw,25px)/1 var(--narrow);text-transform:uppercase;letter-spacing:.03em}
+  .cta-k .arr{display:inline-block;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+  .cta-v{display:flex;justify-content:space-between;gap:12px;margin-top:11px;font:400 12px/1 var(--sans);letter-spacing:.06em;color:var(--ink-soft);transition:color .2s ease}
+  .cta-v span:first-child{text-transform:uppercase;letter-spacing:.12em;font-size:11px}
+  .cta:hover,.cta:focus-visible{background:var(--ink);color:var(--paper)}
+  .cta:hover .cta-v,.cta:focus-visible .cta-v{color:var(--paper)}
+  .cta:hover .arr,.cta:focus-visible .arr{transform:translateX(5px)}
+
+  /* ── рубрики ── */
+  .rubrics{
+    position:sticky;top:0;z-index:30;
+    background-color:var(--paper);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    border-top:3px double var(--ink);border-bottom:1px solid var(--ink);
+  }
+  .rubrics[hidden]{display:none}
+  .rubrics-inner{position:relative;display:flex;align-items:center;gap:clamp(12px,2.2vw,26px);padding-top:8px;padding-bottom:8px}
+  .rubrics-inner::after{content:"";position:absolute;top:0;bottom:0;right:0;width:36px;background:linear-gradient(to right,rgba(230,231,224,0),var(--paper));pointer-events:none}
+  .rubrics-label{flex:none;font:700 11px/1 var(--narrow);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+  .rubrics-scroll{display:flex;gap:clamp(14px,1.9vw,26px);overflow-x:auto;scrollbar-width:none;padding:3px 0 2px;min-width:0}
+  .rubrics-scroll::-webkit-scrollbar{display:none}
+  .rubric{
+    appearance:none;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;
+    padding:0 0 4px;margin:0;cursor:pointer;white-space:nowrap;
+    font:700 14px/1.1 var(--narrow);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft);
+    transition:color .15s ease,border-color .15s ease;
+  }
+  .rubric:hover{color:var(--ink);border-bottom-color:var(--ink)}
+  .rubric[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--red)}
+
+  /* ── сетка работ ── */
+  .works-wrap{padding-top:0}
+  .works{--gap:clamp(20px,3.2vw,46px);list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap);row-gap:0;position:relative}
+  .works::before,.works::after{content:"";position:absolute;top:0;bottom:0;width:1px;background:var(--rule);pointer-events:none}
+  .works::before{left:calc((100% - 2*var(--gap))/3 + var(--gap)/2)}
+  .works::after{left:calc(2*((100% - 2*var(--gap))/3) + 1.5*var(--gap))}
+  .work-item{min-width:0;border-top:1px solid var(--rule);padding:24px 0 32px}
+  .work{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:start;text-decoration:none;color:inherit}
+  .shot{grid-column:1/-1;position:relative;margin:0 0 12px;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);border:1px solid var(--rule)}
+  .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+  .shot::after{content:"";position:absolute;inset:0;border:2px solid var(--red);opacity:0;transition:opacity .18s ease;pointer-events:none}
+  .work:hover .shot::after,.work:focus-visible .shot::after{opacity:1}
+  .work-name{margin:0;font:700 clamp(17px,1.45vw,20px)/1.25 var(--serif);text-underline-offset:4px}
+  .work:hover .work-name,.work:focus-visible .work-name{text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--red)}
+  .work-go{font:400 18px/1.2 var(--serif);color:var(--ink-soft);transition:transform .25s cubic-bezier(.16,1,.3,1),color .2s ease}
+  .work:hover .work-go,.work:focus-visible .work-go{color:var(--red);transform:translateX(4px)}
+  .work-meta{grid-column:1/-1;margin:5px 0 0;font:400 13.5px/1.45 var(--sans);color:var(--ink-soft)}
+
+  /* ── подвал ── */
+  .colophon{margin-top:clamp(24px,4vw,52px);border-top:3px double var(--ink)}
+  .big-cta{display:block;text-decoration:none;border-bottom:1px solid var(--ink);transition:background-color .2s ease,color .2s ease}
+  .big-cta-inner{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-top:clamp(20px,3.4vw,40px);padding-bottom:clamp(18px,3vw,34px)}
+  .big-cta-text{font:700 clamp(38px,8vw,112px)/.9 var(--narrow);text-transform:uppercase;letter-spacing:-.01em}
+  .big-cta-arr{font:400 clamp(34px,6.6vw,92px)/1 var(--serif);transition:transform .3s cubic-bezier(.16,1,.3,1)}
+  .big-cta:hover,.big-cta:focus-visible{background:var(--ink);color:var(--paper)}
+  .big-cta:hover .big-cta-arr,.big-cta:focus-visible .big-cta-arr{transform:translateX(10px)}
+  .colophon-foot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:14px clamp(20px,4vw,64px);align-items:start;padding-top:16px;padding-bottom:clamp(22px,3vw,38px)}
+  .colophon-note{margin:0;max-width:58ch;font:400 14px/1.5 var(--sans);color:var(--ink-soft)}
+  .colophon-meta{margin:0;justify-self:end;text-align:right;font:700 11px/1.6 var(--narrow);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+  .colophon-meta a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule-hard)}
+  .colophon-meta a:hover{border-bottom-color:var(--red);color:var(--red)}
+
+  /* ── движение ── */
+  @media (prefers-reduced-motion: no-preference){
+    .np-b{animation:print .9s cubic-bezier(.16,1,.3,1) both}
+    .np-a,.front-side{animation:rise .7s cubic-bezier(.16,1,.3,1) both}
+    .np-a{animation-delay:.08s}
+    .front-side{animation-delay:.16s}
+    .work-item{animation:card-in .28s ease-out both}
+  }
+  @keyframes print{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes card-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
+
+  /* ── адаптив ── */
+  @media (max-width:980px){
+    .front{grid-template-columns:1fr;align-items:start}
+    .front-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:16px 24px;align-items:end}
+    .dek{margin:0}
+    .works{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .works::before{left:calc(50% - .5px)}
+    .works::after{display:none}
+    .colophon-foot{grid-template-columns:1fr}
+    .colophon-meta{justify-self:start;text-align:left}
+  }
+  @media (max-width:640px){
+    .front-side{grid-template-columns:1fr}
+    .works{grid-template-columns:minmax(0,1fr)}
+    .works::before,.works::after{display:none}
+    .work-item{padding:18px 0 26px}
+    .rubrics-label{display:none}
+    .strip{justify-content:flex-start}
+  }
 </style>
 </head>
 <body>
-<main>
-  <p class="tagline">Кирилл Волков и Евгений Минаев · сайты-визитки за 2–3 дня</p>
-  <h1>Вот мои примеры</h1>
-  <p class="lead">Работы для малого бизнеса и сообществ ВКонтакте. Каждая визитка собрана только по открытым данным, без выдуманных цен и отзывов. Выбери свою нишу и посмотри, как это выглядит.</p>
-  <a class="cta" href="https://t.me/blisme">Написать мне →</a>
+<a class="skip" href="#works">К примерам</a>
 
-  <h2>Красота и здоровье</h2>
-  <ul>
-    <li><a class="row" href="beauty-studio-gubaha/"><span><span class="name">Бьюти-студия</span><span class="what" style="display:block">Брови, ламинирование ресниц, обучение, губы · Губаха</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="vizazhist-shchelkovo/"><span><span class="name">Визажист Анна</span><span class="what" style="display:block">Макияж, брови, укладка · Щёлково</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/krokus-kotlas/"><span><span class="name">Салон красоты «Крокус»</span><span class="what" style="display:block">Салон красоты · Котлас</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/pravka-tela-demo/"><span><span class="name">Правка тела</span><span class="what" style="display:block">Массаж и кинезиология · Нижняя Тура</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/kozir-segezha/"><span><span class="name">Татьяна Козырева</span><span class="what" style="display:block">Визаж и перманентный макияж · Сегежа</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/trendfit-chkalovsk/"><span><span class="name">ТрендФит</span><span class="what" style="display:block">Фитнес: Jumping, сила, Zumba · Чкаловск</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="vetbagira/"><span><span class="name">Ветклиника «Багира»</span><span class="what" style="display:block">Ветеринарная клиника · Балабаново</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="beauty-kt/"><span><span class="name">Косметолог</span><span class="what" style="display:block">Косметология: чистки, карбокситерапия, биоревитализация, губы · Краснотурьинск</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="palitra-veka/"><span><span class="name">Палитра века</span><span class="what" style="display:block">Наращивание ресниц · Ковдор</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="nok-nogotok/"><span><span class="name">Маникюр Алина</span><span class="what" style="display:block">Маникюр, наращивание, педикюр · Новотроицк</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="velour-tattoo/"><span><span class="name">Velour Tattoo</span><span class="what" style="display:block">Тату-студия · Москва</span></span><span class="arrow">→</span></a></li>
+<header class="masthead">
+  <div class="wrap">
+    <div class="strip">
+      <span>Кирилл Волков и Евгений Минаев</span>
+      <span>сайты-визитки за 2–3 дня</span>
+    </div>
+    <div class="front">
+      <h1 class="nameplate"><span class="np-a">вот мои</span> <span class="np-b">примеры</span></h1>
+      <div class="front-side">
+        <p class="dek">Работы для малого бизнеса и сообществ ВКонтакте. Каждая визитка собрана только по открытым данным, без выдуманных цен и отзывов.</p>
+        <a class="cta" href="https://t.me/blisme">
+          <span class="cta-k">Написать мне <span class="arr" aria-hidden="true">→</span></span>
+          <span class="cta-v"><span>Telegram</span><span>@blisme</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="rubrics" id="rubrics" aria-label="Рубрики" hidden>
+  <div class="rubrics-inner wrap">
+    <span class="rubrics-label" aria-hidden="true">Рубрики</span>
+    <div class="rubrics-scroll" role="group" aria-label="Фильтр работ по рубрикам">
+      <button type="button" class="rubric" data-filter="all" aria-pressed="true">Все</button>
+      <button type="button" class="rubric" data-filter="beauty" aria-pressed="false">Красота и здоровье</button>
+      <button type="button" class="rubric" data-filter="kids" aria-pressed="false">Дети и сообщества</button>
+      <button type="button" class="rubric" data-filter="sport" aria-pressed="false">Спорт и отдых</button>
+      <button type="button" class="rubric" data-filter="food" aria-pressed="false">Еда и цветы</button>
+      <button type="button" class="rubric" data-filter="home" aria-pressed="false">Дом, товары и услуги</button>
+    </div>
+    <p class="sr-only" id="rubrics-status" aria-live="polite"></p>
+  </div>
+</nav>
+
+<main id="works" class="works-wrap wrap" tabindex="-1">
+  <ul class="works">
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="beauty-studio-gubaha/">
+        <figure class="shot"><img src="previews/beauty-studio-gubaha.jpg" alt="Скриншот главной страницы сайта бьюти-студии в Губахе" width="720" height="450" loading="eager" decoding="async"></figure>
+        <h2 class="work-name">Бьюти-студия</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Брови, ламинирование ресниц, обучение, губы · Губаха</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="vizazhist-shchelkovo/">
+        <figure class="shot"><img src="previews/vizazhist-shchelkovo.jpg" alt="Скриншот главной страницы сайта визажиста Анны в Щёлкове" width="720" height="450" loading="eager" decoding="async"></figure>
+        <h2 class="work-name">Визажист Анна</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Макияж, брови, укладка · Щёлково</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="https://dimokayt-ai.github.io/krokus-kotlas/" rel="noopener">
+        <figure class="shot"><img src="previews/krokus-kotlas.jpg" alt="Скриншот главной страницы сайта салона красоты «Крокус» в Котласе" width="720" height="450" loading="eager" decoding="async"></figure>
+        <h2 class="work-name">Салон красоты «Крокус»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Салон красоты · Котлас</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="https://dimokayt-ai.github.io/pravka-tela-demo/" rel="noopener">
+        <figure class="shot"><img src="previews/pravka-tela-demo.jpg" alt="Скриншот главной страницы сайта «Правка тела» в Нижней Туре" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Правка тела</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Массаж и кинезиология · Нижняя Тура</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="https://dimokayt-ai.github.io/kozir-segezha/" rel="noopener">
+        <figure class="shot"><img src="previews/kozir-segezha.jpg" alt="Скриншот главной страницы сайта Татьяны Козыревой в Сегеже" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Татьяна Козырева</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Визаж и перманентный макияж · Сегежа</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="trendfit-chkalovsk/">
+        <figure class="shot"><img src="previews/trendfit-chkalovsk.jpg" alt="Скриншот главной страницы сайта фитнес-клуба «ТрендФит» в Чкаловске" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">ТрендФит</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Фитнес: Jumping, сила, Zumba · Чкаловск</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="vetbagira/">
+        <figure class="shot"><img src="previews/vetbagira.jpg" alt="Скриншот главной страницы сайта ветклиники «Багира» в Балабанове" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Ветклиника «Багира»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Ветеринарная клиника · Балабаново</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="beauty-kt/">
+        <figure class="shot"><img src="previews/beauty-kt.jpg" alt="Скриншот главной страницы сайта косметолога в Краснотурьинске" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Косметолог</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Косметология: чистки, карбокситерапия, биоревитализация, губы · Краснотурьинск</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="palitra-veka/">
+        <figure class="shot"><img src="previews/palitra-veka.jpg" alt="Скриншот главной страницы сайта «Палитра века» в Ковдоре" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Палитра века</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Наращивание ресниц · Ковдор</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="nok-nogotok/">
+        <figure class="shot"><img src="previews/nok-nogotok.jpg" alt="Скриншот главной страницы сайта маникюра Алины в Новотроицке" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Маникюр Алина</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Маникюр, наращивание, педикюр · Новотроицк</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="beauty">
+      <a class="work" href="velour-tattoo/">
+        <figure class="shot"><img src="previews/velour-tattoo.jpg" alt="Скриншот главной страницы сайта тату-студии Velour Tattoo в Москве" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Velour Tattoo</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Тату-студия · Москва</p>
+      </a>
+    </li>
+
+    <li class="work-item" data-rubric="kids">
+      <a class="work" href="deti-inza/">
+        <figure class="shot"><img src="previews/deti-inza.jpg" alt="Скриншот главной страницы сайта детского центра в Инзе" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Раннее развитие детей</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Детский центр: развитие и подготовка к школе · Инза</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="kids">
+      <a class="work" href="atrium-women/">
+        <figure class="shot"><img src="previews/atrium-women.jpg" alt="Скриншот главной страницы сайта женского клуба «АТРИУМ» в Инзе" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">АТРИУМ</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Женский клуб: психология, творчество, поддержка · Инза</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="kids">
+      <a class="work" href="alinka-photo/">
+        <figure class="shot"><img src="previews/alinka-photo.jpg" alt="Скриншот главной страницы сайта фотографа ♡photo~alinka♡ в Рославле" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">♡photo~alinka♡</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Фотограф · Рославль</p>
+      </a>
+    </li>
+
+    <li class="work-item" data-rubric="sport">
+      <a class="work" href="zumba-bachata/">
+        <figure class="shot"><img src="previews/zumba-bachata.jpg" alt="Скриншот главной страницы сайта танцевальных тренировок Zumba и бачата в Малоярославце" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Zumba и бачата</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Танцевальные тренировки · Малоярославец</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="sport">
+      <a class="work" href="shale/">
+        <figure class="shot"><img src="previews/shale.jpg" alt="Скриншот главной страницы сайта гостевого дома «Шале» в Кандалакшском районе" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Гостевой дом «Шале»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Гостевой дом · Кандалакшский район</p>
+      </a>
+    </li>
+
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="https://dimokayt-ai.github.io/shaurma-demo/" rel="noopener">
+        <figure class="shot"><img src="previews/shaurma-demo.jpg" alt="Скриншот главной страницы сайта «Оранжевая шаурма» в Шумихе" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Оранжевая шаурма</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Шаурма и гриль · Шумиха</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="https://dimokayt-ai.github.io/sauna-lukhovitsy-demo/" rel="noopener">
+        <figure class="shot"><img src="previews/sauna-lukhovitsy-demo.jpg" alt="Скриншот главной страницы сайта сауны с бассейном The Best в Луховицах" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">The Best</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Сауна с бассейном · Луховицы</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="bal-cvetov/">
+        <figure class="shot"><img src="previews/bal-cvetov.jpg" alt="Скриншот главной страницы сайта цветочной фермы «Бал Цветов»" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Цветочная ферма «Бал Цветов»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Цветы</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="flora-chernushka/">
+        <figure class="shot"><img src="previews/flora-chernushka.jpg" alt="Скриншот главной страницы сайта цветочного магазина «Флора» в Чернушке" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Цветы «Флора»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Цветочный магазин · Чернушка</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="https://dimokayt-ai.github.io/violets-from-juliya/" rel="noopener">
+        <figure class="shot"><img src="previews/violets-from-juliya.jpg" alt="Скриншот главной страницы сайта «Фиалки от Юлии»" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Фиалки от Юлии</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Коллекционные сенполии</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="elite-perfume/">
+        <figure class="shot"><img src="previews/elite-perfume.jpg" alt="Скриншот главной страницы сайта ELITE Perfume" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">ELITE Perfume</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Наливная парфюмерия</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="food">
+      <a class="work" href="pulse-kimry/">
+        <figure class="shot"><img src="previews/pulse-kimry.jpg" alt="Скриншот главной страницы сайта доставки суши «Пульс Кимры» в Кимрах" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Пульс Кимры</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Доставка суши и роллов · Кимры</p>
+      </a>
+    </li>
+
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="korpusnaya-era/">
+        <figure class="shot"><img src="previews/korpusnaya-era.jpg" alt="Скриншот главной страницы сайта «Корпусная Эра» в Арзамасе" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Корпусная Эра</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Мебель на заказ · Арзамас</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="dinastia-mebel/">
+        <figure class="shot"><img src="previews/dinastia-mebel.jpg" alt="Скриншот главной страницы сайта мебельного салона «Dинастия» в Кольчугине" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Мебельный салон «Dинастия»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Кухни, шкафы, мебель на заказ · Кольчугино</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="https://dimokayt-ai.github.io/stroyremont-demo/" rel="noopener">
+        <figure class="shot"><img src="previews/stroyremont-demo.jpg" alt="Скриншот главной страницы сайта «Строительство и Ремонт» в Аше" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Строительство и Ремонт</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Фундамент, кровля, фасады · Аша</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="https://dimokayt-ai.github.io/pz51-landing/" rel="noopener">
+        <figure class="shot"><img src="previews/pz51-landing.jpg" alt="Скриншот главной страницы сайта PZ51 в Полярных Зорях" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">PZ51</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Авто из Китая под ключ · Полярные Зори</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="https://dimokayt-ai.github.io/vygodnaya-nedvizhimost/" rel="noopener">
+        <figure class="shot"><img src="previews/vygodnaya-nedvizhimost.jpg" alt="Скриншот главной страницы сайта «Выгодная недвижимость» в Ростове-на-Дону" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Выгодная недвижимость</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Риэлтор · Ростов-на-Дону</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="detskiy-ray-barysh/">
+        <figure class="shot"><img src="previews/detskiy-ray-barysh.jpg" alt="Скриншот главной страницы сайта магазина детских товаров «Детский Рай» в Барыше" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">«Детский Рай»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Магазин детских товаров · Барыш</p>
+      </a>
+    </li>
+    <li class="work-item" data-rubric="home">
+      <a class="work" href="legion-velsk/">
+        <figure class="shot"><img src="previews/legion-velsk.jpg" alt="Скриншот главной страницы сайта автосервиса «ЛЕГИОН» в Вельске" width="720" height="450" loading="lazy" decoding="async"></figure>
+        <h2 class="work-name">Автосервис «ЛЕГИОН»</h2>
+        <span class="work-go" aria-hidden="true">→</span>
+        <p class="work-meta">Ремонт и обслуживание авто · Вельск</p>
+      </a>
+    </li>
   </ul>
-
-  <h2>Дети и сообщества</h2>
-  <ul>
-    <li><a class="row" href="deti-inza/"><span><span class="name">Раннее развитие детей</span><span class="what" style="display:block">Детский центр: развитие и подготовка к школе · Инза</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="atrium-women/"><span><span class="name">АТРИУМ</span><span class="what" style="display:block">Женский клуб: психология, творчество, поддержка · Инза</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="alinka-photo/"><span><span class="name">♡photo~alinka♡</span><span class="what" style="display:block">Фотограф · Рославль</span></span><span class="arrow">→</span></a></li>
-  </ul>
-
-  <h2>Спорт и отдых</h2>
-  <ul>
-    <li><a class="row" href="zumba-bachata/"><span><span class="name">Zumba и бачата</span><span class="what" style="display:block">Танцевальные тренировки · Малоярославец</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="shale/"><span><span class="name">Гостевой дом «Шале»</span><span class="what" style="display:block">Гостевой дом · Кандалакшский район</span></span><span class="arrow">→</span></a></li>
-  </ul>
-
-  <h2>Еда и цветы</h2>
-  <ul>
-    <li><a class="row" href="https://dimokayt-ai.github.io/shaurma-demo/"><span><span class="name">Оранжевая шаурма</span><span class="what" style="display:block">Шаурма и гриль · Шумиха</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/sauna-lukhovitsy-demo/"><span><span class="name">The Best</span><span class="what" style="display:block">Сауна с бассейном · Луховицы</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="bal-cvetov/"><span><span class="name">Цветочная ферма «Бал Цветов»</span><span class="what" style="display:block">Цветы</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="flora-chernushka/"><span><span class="name">Цветы «Флора»</span><span class="what" style="display:block">Цветочный магазин · Чернушка</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/violets-from-juliya/"><span><span class="name">Фиалки от Юлии</span><span class="what" style="display:block">Коллекционные сенполии</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="elite-perfume/"><span><span class="name">ELITE Perfume</span><span class="what" style="display:block">Наливная парфюмерия</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="pulse-kimry/"><span><span class="name">Пульс Кимры</span><span class="what" style="display:block">Доставка суши и роллов · Кимры</span></span><span class="arrow">→</span></a></li>
-  </ul>
-
-  <h2>Дом, товары, услуги</h2>
-  <ul>
-    <li><a class="row" href="korpusnaya-era/"><span><span class="name">Корпусная Эра</span><span class="what" style="display:block">Мебель на заказ · Арзамас</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="dinastia-mebel/"><span><span class="name">Мебельный салон «Dинастия»</span><span class="what" style="display:block">Кухни, шкафы, мебель на заказ · Кольчугино</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/stroyremont-demo/"><span><span class="name">Строительство и Ремонт</span><span class="what" style="display:block">Фундамент, кровля, фасады · Аша</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/pz51-landing/"><span><span class="name">PZ51</span><span class="what" style="display:block">Авто из Китая под ключ · Полярные Зори</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="https://dimokayt-ai.github.io/vygodnaya-nedvizhimost/"><span><span class="name">Выгодная недвижимость</span><span class="what" style="display:block">Риэлтор · Ростов-на-Дону</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="detskiy-ray-barysh/"><span><span class="name">«Детский Рай»</span><span class="what" style="display:block">Магазин детских товаров · Барыш</span></span><span class="arrow">→</span></a></li>
-    <li><a class="row" href="legion-velsk/"><span><span class="name">Автосервис «ЛЕГИОН»</span><span class="what" style="display:block">Ремонт и обслуживание авто · Вельск</span></span><span class="arrow">→</span></a></li>
-  </ul>
-
-  <footer>Все сайты собраны по открытым страницам сообществ ВКонтакте. Хочешь такой же для своего бизнеса — напиши мне.</footer>
 </main>
+
+<footer class="colophon">
+  <a class="big-cta" href="https://t.me/blisme">
+    <span class="wrap big-cta-inner">
+      <span class="big-cta-text">Написать мне</span>
+      <span class="big-cta-arr" aria-hidden="true">→</span>
+    </span>
+  </a>
+  <div class="wrap colophon-foot">
+    <p class="colophon-note">Все сайты собраны по открытым страницам сообществ ВКонтакте. Хочешь такой же для своего бизнеса — напиши мне.</p>
+    <p class="colophon-meta">Кирилл Волков и Евгений Минаев<br>сайты-визитки за 2–3 дня<br><a href="https://t.me/blisme" rel="noopener">Telegram · t.me/blisme</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var bar = document.getElementById('rubrics');
+  if (!bar) return;
+  var buttons = Array.prototype.slice.call(bar.querySelectorAll('.rubric'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.work-item'));
+  var status = document.getElementById('rubrics-status');
+  var works = document.getElementById('works');
+
+  bar.hidden = false;
+
+  function apply(filter, label) {
+    var shown = 0;
+    items.forEach(function (item) {
+      var match = filter === 'all' || item.getAttribute('data-rubric') === filter;
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === filter));
+    });
+    if (status) status.textContent = (filter === 'all' ? 'Все работы' : label) + ' — ' + shown;
+    if (works && works.getBoundingClientRect().top < 0) {
+      var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      works.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+    }
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      apply(b.getAttribute('data-filter'), b.textContent.trim());
+    });
+  });
+})();
+</script>
 </body>
 </html>
